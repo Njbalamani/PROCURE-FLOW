@@ -1,0 +1,1 @@
+package com.procureflow.vendors.entity; public enum VendorStatus { PENDING, ACTIVE, SUSPENDED, BLACKLISTED }

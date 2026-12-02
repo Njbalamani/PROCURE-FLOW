@@ -1,0 +1,1 @@
+package com.procureflow.requisitions.entity; public enum RequisitionStatus { DRAFT,SUBMITTED,UNDER_APPROVAL,APPROVED,REJECTED,ORDERED }

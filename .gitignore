@@ -1,0 +1,20 @@
+# Build output
+ProcureFlow/backend/target/
+ProcureFlow/frontend/dist/
+ProcureFlow/frontend/node_modules/
+
+# Local runtime data
+ProcureFlow/.local/
+*.log
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local environment overrides
+.env
+.env.local
+ProcureFlow/.env

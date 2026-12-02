@@ -1,0 +1,2 @@
+package com.procureflow.users.entity;
+public enum Role { SUPER_ADMIN, PROCUREMENT_MANAGER, DEPARTMENT_MANAGER, FINANCE_OFFICER, VENDOR, EMPLOYEE }

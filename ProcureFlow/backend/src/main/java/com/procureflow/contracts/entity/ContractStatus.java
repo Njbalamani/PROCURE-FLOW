@@ -1,0 +1,1 @@
+package com.procureflow.contracts.entity; public enum ContractStatus { DRAFT,ACTIVE,EXPIRED,TERMINATED }

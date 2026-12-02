@@ -1,0 +1,1 @@
+package com.procureflow.purchaseorders.entity; public enum POStatus { DRAFT,ISSUED,ACKNOWLEDGED,IN_DELIVERY,DELIVERED,CANCELLED }
